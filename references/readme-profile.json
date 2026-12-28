@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 271｜Private Emblem: reduces the subject of a photo to one tiny folk-modern mark that reads like a logo, seal or personal emblem even at small size — one outline, one pose or one key feature in simplified geometry, flat colour and a few lines, a little handmade and plain yet clear and strong, printed in one to three spot colours from the photo on warm-white uncoated paper with screen-print texture, uneven ink coverage, slightly rough edges and paper fibres, the mark small in extreme white space, and only a short number or word in small modern editorial type. Not a smooth commercial logo, app icon or cartoon. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-271 or asks for folk-print emblem, spot-colour mark or naive graphic logo from a photo.",
-  "short_description": "私人徽记：把照片主体收成一枚民艺印刷感的私人徽记，一到三种专色印在暖白纸上",
+  "short_description": "漏白专色徽·丝网印刷·亚麻织标：把照片主体收成一枚民艺印刷感的私人徽记，一到三种专色印在暖白纸上",
   "zh-CN": {
-    "name": "私人徽记",
+    "name": "漏白专色徽·丝网印刷·亚麻织标",
+    "old_name": "私人徽记",
+    "open": "大片实景缩成一个居中的徽标，专色印在带麻点的糙纸上。油墨里露着纸底，底下再配着细字。",
+    "points": [
+      {
+        "title": "小字接住了上半片海",
+        "text": "帆船那张，「航行」底下印着一行小字「在更大的蓝色里」。下半幅的海缩成了船底几道蓝波纹，可这行字把上半幅的大海接住了，上下两半就这么搭上了话。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "不勾黑边，靠纸白分前后",
+        "text": "三个南瓜那张，原图里小橘南瓜贴在两个大的前头，都摆在木桌上。到了下半幅，木桌不画了，黑线也不勾，省掉轮廓线后，紧挨着的瓜身光靠一道纸白缝就分清了前后。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "把配色压到一到三种专色，写明纸面带纤维、油墨漏白。颜色一少，外形就能直接立住。油墨里露出粗纸的白点，平涂色块也带着手印的毛糙边。换到陶瓷茶壶也管用。",
+    "trick_prompt": "删去背景，把主体提炼为居中徽标；从原图取一至三种专色做丝网印刷平涂，落在带纤维的米白纸上，油墨微露纸底，下方配极小短字。",
+    "when": "主体轮廓干脆、去掉背景也立得住的照片：单车、茶壶、灯塔或者瓜果。",
     "tagline": "把照片主体收成一枚民艺印刷感的私人徽记：一个轮廓、几块专色、纸上的油墨。",
     "look": "只保留能代表原物身份的一样东西：一个轮廓、一种姿态、一段结构或一个关键特征，用简化轮廓、几何概括、平面色块和少量线条压成一个像 Logo、印章或图腾的小符号，缩得很小也能一眼认出。它带一点手工的朴拙，但清楚、简洁、有力量。颜色从照片里取一到三种，像专色印刷一样印在暖白或米白的无涂层纸上，看得见纸纤维、油墨覆盖不均和边缘的细微粗糙。符号小，留白大；旁边只有一个很短的编号或词，和符号形成大小反差。",
     "traits": ["极简符号", "民艺印刷", "私人徽记", "极端留白", "专色纸感", "一到三色"],
