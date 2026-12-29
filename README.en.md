@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 271｜Private Emblem
+# XXD Panel 271｜Bare-Paper Colour Badge · Screenprint · Woven Linen Label
 
 **Turns your subject into a small folk-print private emblem: one outline, a few spot colours, ink on paper.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A sweeping real-life scene shrinks to a centred badge, printed in spot colours on rough, speckled paper. The paper shows through the ink, with tiny type underneath.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-01.png" alt="Small type catches the sea above"><br><strong>Small type catches the sea above</strong><br>In the sailboat image, a line of small type, “在更大的蓝色里” (in the bigger blue), sits beneath “航行” (Sailing). The sea in the lower half is reduced to a few blue ripples under the boat, but those few words reach up to the vast sea above and link the two halves.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-02.png" alt="No outlines, just a strip of bare paper"><br><strong>No outlines, just a strip of bare paper</strong><br>In the image with three pumpkins, the original photo shows a small orange pumpkin in front of two larger ones, all on a wooden table. In the lower half, the wooden table is left out and there are no black outlines. With the outlines left out, a slim strip of white paper is enough to separate the pumpkins where they touch and show which is in front.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Limit the palette to one to three spot colours, and specify a fibrous paper surface with ink that lets the paper show through. With fewer colours, the shape can stand on its own. White flecks of rough paper show through the ink, and the flat fills have the rough edges of hand printing. It works on a ceramic teapot, too.
+
+Copy this line:
+
+> Remove the background and distil the subject into a centred badge; take one to three spot colours from the original photo and use them for flat screenprint fills on warm white, fibrous paper, with the ink letting a little paper show through and very small, short lettering underneath.
+
+**When to use it:** Photos with a crisp subject silhouette that still reads clearly with the background removed: a bicycle, teapot, lighthouse, or fruit.
+
+**Formerly:** Private Emblem<br>**Keywords:** Minimal symbol · Folk print · Private emblem · Extreme white space · Spot colour on paper · One to three colours
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 271 prompt.
 
-- **What it looks like:** Only one thing that carries the original's identity is kept: an outline, a pose, a piece of structure or a key feature, pressed with simplified contours, geometric reduction, flat colour and a few lines into a small symbol that reads like a logo, seal or totem and is still recognisable at a tiny size. It has a little handmade plainness yet stays clear, simple and strong. One to three colours from the photo are printed like spot colours on warm-white or cream uncoated paper, with paper fibres, uneven ink coverage and slightly rough edges visible. The mark is small and the white space large; only a very short number or word sits beside it, in sharp contrast of scale.
-- **Keywords:** Minimal symbol · Folk print · Private emblem · Extreme white space · Spot colour on paper · One to three colours
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

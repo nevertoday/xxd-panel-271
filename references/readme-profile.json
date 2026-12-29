@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 271｜Private Emblem: reduces the subject of a photo to one tiny folk-modern mark that reads like a logo, seal or personal emblem even at small size — one outline, one pose or one key feature in simplified geometry, flat colour and a few lines, a little handmade and plain yet clear and strong, printed in one to three spot colours from the photo on warm-white uncoated paper with screen-print texture, uneven ink coverage, slightly rough edges and paper fibres, the mark small in extreme white space, and only a short number or word in small modern editorial type. Not a smooth commercial logo, app icon or cartoon. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-271 or asks for folk-print emblem, spot-colour mark or naive graphic logo from a photo.",
+  "skill_description": "XXD Panel 271｜Bare-Paper Colour Badge · Screenprint · Woven Linen Label: reduces the subject of a photo to one tiny folk-modern mark that reads like a logo, seal or personal emblem even at small size — one outline, one pose or one key feature in simplified geometry, flat colour and a few lines, a little handmade and plain yet clear and strong, printed in one to three spot colours from the photo on warm-white uncoated paper with screen-print texture, uneven ink coverage, slightly rough edges and paper fibres, the mark small in extreme white space, and only a short number or word in small modern editorial type. Not a smooth commercial logo, app icon or cartoon. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-271 or asks for folk-print emblem, spot-colour mark or naive graphic logo from a photo. Formerly Private Emblem.",
   "short_description": "漏白专色徽·丝网印刷·亚麻织标：把照片主体收成一枚民艺印刷感的私人徽记，一到三种专色印在暖白纸上",
   "zh-CN": {
     "name": "漏白专色徽·丝网印刷·亚麻织标",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Private Emblem",
+    "name": "Bare-Paper Colour Badge · Screenprint · Woven Linen Label",
+    "old_name": "Private Emblem",
+    "open": "A sweeping real-life scene shrinks to a centred badge, printed in spot colours on rough, speckled paper. The paper shows through the ink, with tiny type underneath.",
+    "points": [
+      {
+        "title": "Small type catches the sea above",
+        "text": "In the sailboat image, a line of small type, “在更大的蓝色里” (in the bigger blue), sits beneath “航行” (Sailing). The sea in the lower half is reduced to a few blue ripples under the boat, but those few words reach up to the vast sea above and link the two halves.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "No outlines, just a strip of bare paper",
+        "text": "In the image with three pumpkins, the original photo shows a small orange pumpkin in front of two larger ones, all on a wooden table. In the lower half, the wooden table is left out and there are no black outlines. With the outlines left out, a slim strip of white paper is enough to separate the pumpkins where they touch and show which is in front.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "Limit the palette to one to three spot colours, and specify a fibrous paper surface with ink that lets the paper show through. With fewer colours, the shape can stand on its own. White flecks of rough paper show through the ink, and the flat fills have the rough edges of hand printing. It works on a ceramic teapot, too.",
+    "trick_prompt": "Remove the background and distil the subject into a centred badge; take one to three spot colours from the original photo and use them for flat screenprint fills on warm white, fibrous paper, with the ink letting a little paper show through and very small, short lettering underneath.",
+    "when": "Photos with a crisp subject silhouette that still reads clearly with the background removed: a bicycle, teapot, lighthouse, or fruit.",
     "tagline": "Turns your subject into a small folk-print private emblem: one outline, a few spot colours, ink on paper.",
     "look": "Only one thing that carries the original's identity is kept: an outline, a pose, a piece of structure or a key feature, pressed with simplified contours, geometric reduction, flat colour and a few lines into a small symbol that reads like a logo, seal or totem and is still recognisable at a tiny size. It has a little handmade plainness yet stays clear, simple and strong. One to three colours from the photo are printed like spot colours on warm-white or cream uncoated paper, with paper fibres, uneven ink coverage and slightly rough edges visible. The mark is small and the white space large; only a very short number or word sits beside it, in sharp contrast of scale.",
     "traits": ["Minimal symbol", "Folk print", "Private emblem", "Extreme white space", "Spot colour on paper", "One to three colours"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "個人の徽章",
-    "tagline": "写真の主役を民藝の版画のような個人の徽章にします。輪郭一つ、特色を数色、紙の上のインク。",
+    "name": "紙白を見せるバッジ・シルクスクリーン・リネンの織りラベル",
+    "old_name": "個人の徽章",
+    "open": "大きな実景を小さな徽章にまとめて中央に置きます。特色インクで、繊維の見えるざら紙に刷り、インクの隙間から紙の白をのぞかせて、下には小さな文字を添えます。",
+    "points": [
+      {
+        "title": "小さな文字が上半分の海を受け止める",
+        "text": "帆船の絵では、タイトルの「航行」の下に「在更大的蓝色里」（もっと大きな青の中で）と小さく刷られています。下半分の画面では海が船の下の青い波線だけに省略されていますが、この文字が上半分の広い海を受け止め、上下の半分が言葉を交わすようにつながります。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "黒い輪郭線なし、紙の白で前後を分ける",
+        "text": "3つのかぼちゃの絵では、元の写真で小さなかぼちゃが2つの大きなかぼちゃの前にあり、どれも木のテーブルに置かれています。下半分ではテーブルを描かず、黒い輪郭線も引いていません。輪郭線がなくても、隣り合うかぼちゃの間の白い紙地だけで、前後が見分けられます。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "色を1〜3色の特色に絞り、紙に繊維が見えることと、インクから紙の白がのぞくことを書きます。色が少ないと、輪郭がくっきり立ちます。ざら紙の白い点がインクの中に見え、ベタ塗りの色面にも、手で刷ったようなかすれた縁が残ります。陶器のティーポットにも使えます。",
+    "trick_prompt": "背景をなくし、主役を中央のエンブレムにまとめる。元の写真から1〜3色の特色を選び、シルクスクリーンのベタ塗りで、繊維の見える生成り色の紙に刷る。インクから紙の白を少しのぞかせ、下にごく小さな短い文字を添える。",
+    "when": "輪郭がはっきりしていて、背景をなくしても主役が立つ写真。自転車、ティーポット、灯台、果物など。",
+    "tagline": "写真の主役を、民芸版画風の小さな個人の徽章にまとめます。輪郭ひとつ、特色を数色、紙の上のインク。",
     "look": "もとのものを表すものを一つだけ残します。輪郭、姿勢、構造の一部、あるいは決め手となる特徴を、簡略化した輪郭、幾何学的な要約、平らな色面、わずかな線でロゴ、印章、トーテムのような小さな記号に圧縮し、ごく小さくしても一目でわかるようにします。手仕事の素朴さが少しありながら、はっきりと簡潔で力があります。色は写真から一〜三色を取り、特色印刷のように温かな白や生成りの非塗工紙に刷り、紙の繊維、インクのむら、縁のかすかなざらつきが見えます。記号は小さく、余白は大きく、そばにはごく短い番号か言葉が一つあるだけで、大きさの対比をつくります。",
-    "traits": ["ミニマルな記号", "民藝の版画", "個人の徽章", "極端な余白", "特色と紙の質感", "一〜三色"],
+    "traits": ["ミニマルなシンボル", "民芸版画", "個人の徽章", "極端な余白", "紙の質感を生かした特色", "1〜3色"],
     "good": [
       "形が一目でわかる主役：うさぎ、自転車、コーヒーカップ、灯台",
       "自分や小さな場所を表すもの：家の犬、行きつけのパン屋、玄関先の木",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "나만의 휘장",
-    "tagline": "사진 속 주인공을 민예 판화 느낌의 개인 휘장으로 만듭니다. 윤곽 하나, 별색 몇 가지, 종이 위의 잉크.",
+    "name": "흰 바탕 비치는 별색 엠블럼 · 실크스크린 · 리넨 직조 라벨",
+    "old_name": "나만의 휘장",
+    "open": "넓은 실경 이미지를 화면 중앙의 엠블럼 하나로 줄여요. 별색 잉크가 섬유 결이 살아 있는 거친 종이에 찍혀 있어요. 잉크가 고르게 덮이지 않아 종이 바탕이 드러나고, 아래에는 작은 글씨가 놓여 있어요.",
+    "points": [
+      {
+        "title": "작은 글씨가 위쪽 바다와 이어져요",
+        "text": "돛단배 그림에는 '航行'(항해) 아래에 '在更大的蓝色里'(더 넓은 파란색 안에서)라는 작은 글씨가 한 줄 찍혀 있어요. 아래쪽 바다는 배 밑에 몇 줄의 파란 물결로 줄었지만, 이 글씨가 위쪽의 넓은 바다와 이어지면서 화면 위아래가 자연스럽게 맞물려요.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "검은 테두리 대신 종이의 흰 틈",
+        "text": "호박 세 개 그림에서 원본 사진 속 작은 주황색 호박은 큰 호박 두 개 앞에 놓여 있고, 모두 나무 탁자 위에 있어요. 아래쪽 그림에서는 탁자를 그리지 않고 검은 선도 두르지 않았어요. 윤곽선을 그리지 않으니 바짝 붙은 호박도 종이 흰 틈 하나만으로 앞뒤가 구분돼요.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "별색은 한 가지에서 세 가지로 제한해 보세요. 종이는 섬유 결이 있는 것으로, 잉크는 종이 바탕이 살짝 드러나게 고르게 덮이지 않는다고 적으면 돼요. 색이 적으면 형태가 곧바로 또렷하게 서요. 잉크 사이로 거친 종이의 흰 점이 드러나고, 평면 색면 가장자리에도 손으로 찍은 듯한 거친 자국이 남아요. 도자기 찻주전자에도 잘 맞아요.",
+    "trick_prompt": "배경을 없애고 주인공을 화면 중앙의 엠블럼으로 다듬기, 원본 사진에서 별색을 한 가지에서 세 가지까지 골라 실크스크린 평면 채색하기, 섬유 결이 있는 미색 종이에 인쇄해 잉크 사이로 종이 바탕이 살짝 드러나게 하기, 아래에 아주 작은 문구 넣기",
+    "when": "배경을 없애도 형태가 또렷하게 살아남는 사진: 자전거, 찻주전자, 등대 또는 과일.",
+    "tagline": "사진 속 주인공을 윤곽 하나로 단순화해, 몇 가지 별색과 종이 위 잉크로 민예풍 개인 엠블럼을 만들어요.",
     "look": "원래의 것을 대표하는 한 가지만 남깁니다. 윤곽 하나, 자세 하나, 구조 한 부분이나 핵심 특징 하나를 단순한 윤곽, 기하학적 요약, 납작한 색면, 몇 줄의 선으로 눌러 로고나 인장, 토템 같은 작은 기호로 만들며, 아주 작게 줄여도 한눈에 알아볼 수 있습니다. 손으로 만든 소박함이 조금 있지만 분명하고 간결하며 힘이 있습니다. 색은 사진에서 한두 가지, 많으면 세 가지를 골라 별색 인쇄처럼 따뜻한 흰색이나 미색의 비코팅지에 찍고, 종이 섬유와 고르지 않은 잉크, 살짝 거친 가장자리가 보입니다. 기호는 작고 여백은 크며, 옆에는 아주 짧은 번호나 단어 하나만 있어 크기의 대비를 이룹니다.",
-    "traits": ["미니멀 기호", "민예 판화", "개인 휘장", "극단적 여백", "별색과 종이 질감", "한 가지에서 세 가지 색"],
+    "traits": ["미니멀한 기호", "민예풍 인쇄", "개인 엠블럼", "극단적인 여백", "종이 질감이 느껴지는 별색", "한 가지에서 세 가지 색"],
     "good": [
       "모양을 한눈에 알아보는 주인공: 토끼, 자전거, 커피잔, 등대",
       "나나 작은 장소를 대표하는 것: 우리 집 개, 단골 빵집, 문 앞의 나무",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "الشعار الخاص",
-    "tagline": "يحوّل عنصر صورتك إلى شعار شخصي صغير بروح الطباعة الشعبية: خط خارجي واحد وبضعة ألوان خاصة وحبر على ورق.",
+    "name": "شعار بلون خاص مع بياض الورق · طباعة حريرية · ملصق كتان منسوج",
+    "old_name": "الشعار الخاص",
+    "open": "يُختزل مشهد واقعي واسع إلى شعار في الوسط، مطبوع بلون خاص على ورق خشن تظهر فيه أليافه. وتتخلل الحبرَ نقاطٌ من بياض الورق، وتأتي تحته كتابة صغيرة.",
+    "points": [
+      {
+        "title": "عبارة صغيرة تلتقي بالبحر في الأعلى",
+        "text": "في صورة القارب الشراعي، تظهر تحت «航行» (إبحار) عبارة صغيرة هي «在更大的蓝色里» (في زرقة أوسع). صار البحر في النصف السفلي بضع تموجات زرقاء تحت القارب، لكن هذه العبارة تصل البحر الواسع في النصف العلوي بتموجات الأسفل، كأن النصفين يتبادلان الكلام.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "بياض الورق يفصل بين الثمار",
+        "text": "في صورة ثمار القرع الثلاث، تظهر الثمرة البرتقالية الصغيرة في الصورة الأصلية ملاصقةً لمقدّمة ثمرتي القرع الأكبر، وكلها على طاولة خشبية. في النصف السفلي اختفت الطاولة، ولم تُرسم خطوط سوداء حول القرع. وبغياب الخطوط الخارجية، يكفي شريط رفيع من بياض الورق لتمييز الثمار المتجاورة وتوضيح ما يتقدم وما يتأخر.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "احصر لوحة الألوان في لون طباعة خاص واحد إلى ثلاثة ألوان خاصة، واذكر أن سطح الورق ليفي وأن الحبر لا يغطيه تماماً. حين تقل الألوان، يبرز الشكل مباشرة. تظهر نقاط الورق الخشن البيضاء من خلال الحبر، وتكتسب المساحات المسطحة حواف خشنة كأنها مطبوعة باليد. وينجح الأسلوب أيضاً مع إبريق شاي خزفي.",
+    "trick_prompt": "احذف الخلفية، واختزل العنصر الرئيسي إلى شعار في الوسط؛ استخرج من الصورة الأصلية لوناً خاصاً واحداً إلى ثلاثة ألوان خاصة، واطبع مساحات مسطحة بالشاشة الحريرية على ورق عاجي ليفي، بحيث يظهر شيء من بياض الورق عبر الحبر، وضع تحته عبارة قصيرة صغيرة جداً.",
+    "when": "صور ذات حدود واضحة للعنصر الرئيسي، تبقى مقروءة حتى بعد حذف الخلفية: دراجة، أو إبريق شاي، أو منارة، أو قرع أو فاكهة.",
+    "tagline": "يحوّل موضوع الصورة إلى شارة شخصية بطابع الطباعة الشعبية: خطّ خارجي واحد، وبضع مساحات بلون طباعة خاص، وحبر على الورق.",
     "look": "لا يُحتفظ إلا بشيء واحد يحمل هوية الأصل: خط خارجي أو وقفة أو جزء من البنية أو سمة أساسية، يُضغط بخطوط مبسّطة واختزال هندسي ومساحات لونية مسطّحة وبضعة خطوط في رمز صغير يُقرأ كشعار أو ختم أو طوطم، ويبقى معروفاً حتى في حجم صغير جداً. فيه شيء من بساطة الصنعة اليدوية، لكنه يبقى واضحاً بسيطاً قوياً. تُطبع من لون إلى ثلاثة ألوان من الصورة كألوان طباعة خاصة على ورق غير مصقول بلون أبيض دافئ أو كريمي، فتظهر ألياف الورق وتغطية الحبر غير المتساوية وخشونة طفيفة في الحواف. الرمز صغير والفراغ واسع؛ ولا يجاوره إلا رقم أو كلمة قصيرة جداً، في تباين حاد في الحجم.",
-    "traits": ["رمز بسيط", "طباعة شعبية", "شعار خاص", "فراغ أبيض شديد", "ألوان خاصة على الورق", "لون إلى ثلاثة ألوان"],
+    "traits": ["رمز مبسّط", "طباعة شعبية", "شارة شخصية", "مساحة بيضاء شاسعة", "ملمس ورقي بألوان طباعة خاصة", "من لون واحد إلى ثلاثة ألوان"],
     "good": [
       "عناصر شكلها يُعرف فوراً: أرنب، دراجة، فنجان قهوة، منارة",
       "أشياء تمثّلك أو تمثّل مكاناً صغيراً: كلب العائلة، مخبزك المفضل، الشجرة عند بابك",
